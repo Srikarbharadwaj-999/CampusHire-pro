@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CampusHire Pro</title>
+
+<!-- Link CSS -->
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav>
+    <h1>🎓 CampusHire Pro</h1>
+    <div class="controls">
+        <button class="btn" onclick="toggleTheme()">🌙</button>
+        <button class="btn">Login</button>
+    </div>
+</nav>
+
+<section class="hero">
+    <h2>Launch Your Career 🚀</h2>
+    <p>Discover internships and jobs curated for college students.</p>
+
+    <div class="search-area">
+        <input type="text" id="searchInput" placeholder="Search job title...">
+        <select id="categoryFilter">
+            <option value="All">All</option>
+            <option value="Internship">Internship</option>
+            <option value="Full-Time">Full-Time</option>
+            <option value="Part-Time">Part-Time</option>
+        </select>
+        <button class="btn" onclick="filterJobs()">Search</button>
+    </div>
+</section>
+
+<section class="jobs">
+    <div class="job-container" id="jobContainer"></div>
+</section>
+
+<!-- Modal -->
+<div class="modal" id="jobModal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal()">✖</span>
+        <h3 id="modalTitle"></h3>
+        <p id="modalCompany"></p>
+        <p id="modalLocation"></p>
+        <p id="modalType"></p>
+        <button class="btn" style="margin-top:15px;">Apply Now</button>
+    </div>
+</div>
+
+<footer>
+    © 2026 CampusHire Pro | Advanced Frontend UI
+</footer>
+
+<!-- Link JavaScript -->
+<script src="script.js"></script>
+
+</body>
+</html>
